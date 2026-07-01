@@ -1,0 +1,37 @@
+# 个人文档，不上传开源
+众视坊-面试应答手册.md
+众视坊-项目描述.md
+REVIEW-审查报告.md
+
+# Java
+zsf-cloud/*/target/
+zsf-cloud/target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 前端
+zsf-frontend/node_modules/
+zsf-frontend/dist/
+
+# Python
+python-ai-engine/__pycache__/
+python-ai-engine/models/
+python-ai-engine/venv/
+*.pyc
+
+# 中间件数据
+docker-data/
+
+# 日志
+logs/
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db
